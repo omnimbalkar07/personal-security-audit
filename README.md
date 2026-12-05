@@ -46,9 +46,9 @@ Skills Demonstrated
 
 Project Report
 
-The complete audit report is available below:
+Download or view the complete audit report:
 
-"View Personal Security Audit Report (PDF)" (Om_Nimbalkar_Personal_Security_Audit_Original_Format.pdf)
+[📄 View Personal Security Audit Report (PDF)](Om_Nimbalkar_Personal_Security_Audit_Original_Format.pdf)
 
 Disclaimer
 
